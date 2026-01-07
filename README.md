@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+https://www.instagram.com/hamada_saeed_mohamed?igsh=cTN4cG80aXVlOHNv
+https://www.linkedin.com/in/hamada-saeed-mohamed-9aa3aa258
+https://www.facebook.com/share/1ARQDZgrJJ/
+tiktok.com/@hamadasmohamed
+https://medium.com/@hamadasaeedmohamed
+https://x.com/hamada_sae31099
